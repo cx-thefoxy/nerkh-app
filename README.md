@@ -1,5 +1,7 @@
 # Nerkh (نرخ)
 
+![Nerkh](screenshots/cover.png)
+
 Live exchange rates for currencies, gold and crypto in Toman.
 نرخ لحظه‌ای ارز، طلا و ارز دیجیتال به تومان.
 
