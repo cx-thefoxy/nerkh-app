@@ -15,3 +15,10 @@ Checksum: see `SHA256.txt`.
 
 ## License
 Proprietary, all rights reserved. This is not open source.
+
+## Screenshots
+<p>
+<img src="screenshots/myket-1.png" width="30%">
+<img src="screenshots/myket-2.png" width="30%">
+<img src="screenshots/myket-3.png" width="30%">
+</p>
