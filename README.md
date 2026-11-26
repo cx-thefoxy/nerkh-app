@@ -17,15 +17,10 @@ Checksum: see `SHA256.txt`.
 Proprietary, all rights reserved. This is not open source.
 
 ## Screenshots
-<p>
-<img src="screenshots/myket-1.png" width="30%">
-<img src="screenshots/myket-2.png" width="30%">
-<img src="screenshots/myket-3.png" width="30%">
-</p>
-
-## Screenshots
-<p>
-<img src="screenshots/myket-1.png" width="30%">
-<img src="screenshots/myket-2.png" width="30%">
-<img src="screenshots/myket-3.png" width="30%">
-</p>
+<table>
+<tr>
+<td><img src="screenshots/myket-1.png" width="100%"></td>
+<td><img src="screenshots/myket-2.png" width="100%"></td>
+<td><img src="screenshots/myket-3.png" width="100%"></td>
+</tr>
+</table>
